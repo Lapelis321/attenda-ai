@@ -1,6 +1,19 @@
-# Attenda AI — M1 waiter workflow
+# Attenda AI — Restaurant workflow prototype
 
-Attenda AI M1 is a local Flask and SQLite demo for coordinating waiter tasks. A manager can create simulated delivery or take-order tasks, and the mobile waiter view receives them through foreground polling. It is a hackathon prototype, not a production restaurant system.
+**Unfair Weekend 2026 hackathon project | Python, Flask, SQLite, JavaScript**
+
+Attenda AI explores how software can help restaurant staff coordinate their daily work. The prototype connects a simulated manager workflow with a mobile-friendly waiter interface, prioritizes tasks and supports human-reviewed order drafts.
+
+This project combines business process understanding with practical software prototyping. It is an experimental local demo, not a production restaurant system.
+
+## Technical overview
+
+- Python and Flask: local application and task APIs.
+- SQLite: persistent tasks, events and order drafts.
+- JavaScript, HTML and CSS: manager and mobile waiter interfaces.
+- pytest and Playwright: regression and browser test suites.
+
+The implemented M1 milestone uses foreground polling and simulated manager events. The separate person-detection experiment is not integrated into the workflow.
 
 ## What M1 implements
 
